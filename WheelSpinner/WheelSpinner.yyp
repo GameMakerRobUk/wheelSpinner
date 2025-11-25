@@ -37,6 +37,7 @@
   "resources":[
     {"id":{"name":"objWheelSpinner","path":"objects/objWheelSpinner/objWheelSpinner.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"spin_the_wheel","path":"scripts/spin_the_wheel/spin_the_wheel.yy",},},
     {"id":{"name":"aud_tick","path":"sounds/aud_tick/aud_tick.yy",},},
     {"id":{"name":"sJauge_0","path":"sprites/sJauge_0/sJauge_0.yy",},},
     {"id":{"name":"sWheelCeint_0","path":"sprites/sWheelCeint_0/sWheelCeint_0.yy",},},

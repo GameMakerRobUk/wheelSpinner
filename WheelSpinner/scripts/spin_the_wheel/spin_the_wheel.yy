@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"spin_the_wheel",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"spin_the_wheel",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
