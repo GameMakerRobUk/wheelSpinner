@@ -11,15 +11,19 @@ rotation_so_far = 0;
 current_index = 0;
 extra_steps = 0;
 
+// Create Event Additions
+total_rotation_steps_needed = 0;
+extra_steps_needed = 0;
+current_index = 0; // Initialize current index
 pin_count = 37;
+target_index = -1;
 
 enum WHEEL_STATE {idle, spinning, finishing}
 
 state = WHEEL_STATE.idle;
 
 numbers = [
-    0,
-    26, 3, 35, 12, 28, 7, 29, 18, 22, 9, 31, 14, 20, 1, 33, 16,
+    0, 26, 3, 35, 12, 28, 7, 29, 18, 22, 9, 31, 14, 20, 1, 33, 16,
     24, 5, 10, 23, 8, 30, 11, 36, 13, 27, 6, 34, 17, 25, 2, 21,
     4, 19, 15, 32
 ];

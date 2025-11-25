@@ -35,6 +35,8 @@
   },
   "name":"WheelSpinner",
   "resources":[
+    {"id":{"name":"fnt_numbers","path":"fonts/fnt_numbers/fnt_numbers.yy",},},
+    {"id":{"name":"fnt_target_number","path":"fonts/fnt_target_number/fnt_target_number.yy",},},
     {"id":{"name":"objWheelSpinner","path":"objects/objWheelSpinner/objWheelSpinner.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"spin_the_wheel","path":"scripts/spin_the_wheel/spin_the_wheel.yy",},},
