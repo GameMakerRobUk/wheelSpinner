@@ -8,6 +8,8 @@ rotation_gauge = 0;
 rotation_speed_base = -(360 / (GAME_SPEED * 3))
 rotation_speed = 0;//rotation_speed_base;
 rotation_so_far = 0;
+current_index = 0;
+extra_steps = 0;
 
 pin_count = 37;
 
