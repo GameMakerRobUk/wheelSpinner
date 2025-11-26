@@ -25,7 +25,7 @@ switch state{
 		//show_debug_message("rotation_speed: " + string(rotation_speed));
 		if (rotation_speed < 0){
 			//show_debug_message("rotation_speed + 0.1: " + string(rotation_speed + 0.1))
-			rotation_speed = clamp(rotation_speed + 0.01, rotation_speed_base, 0);	
+			rotation_speed = clamp(rotation_speed + random_range(0.0095, 0.0096), rotation_speed_base, 0);	
 		}else{
 			state = WHEEL_STATE.reverse;	
 		}
