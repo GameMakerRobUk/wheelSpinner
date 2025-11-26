@@ -1,4 +1,5 @@
 #macro GAME_SPEED game_get_speed(gamespeed_fps)
+#macro GUI_W display_get_gui_width()
 
 gauge_x = (x - sprite_get_xoffset(sprite_index)) + 421;
 gauge_y = (y - sprite_get_yoffset(sprite_index)) + 28;

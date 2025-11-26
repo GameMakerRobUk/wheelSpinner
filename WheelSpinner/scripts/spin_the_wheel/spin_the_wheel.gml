@@ -14,7 +14,7 @@ function spin_the_wheel(_target_index = 0){ // Default target to 0 if none provi
     extra_steps_needed = (_index_diff * (GAME_SPEED * 3) / pin_count);
     
     // Set up the spin parameters
-    spins_wanted = 3; // Use 3 full spins minimum for drama
+    spins_wanted = irandom_range(1, 2); // Use 3 full spins minimum for drama
    // spins = 0;
     rotation_so_far = 0;
 	steps_taken_in_spin_phase = 0;
