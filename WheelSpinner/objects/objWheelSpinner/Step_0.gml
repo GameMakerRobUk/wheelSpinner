@@ -1,12 +1,19 @@
 switch state{
 	
 	case WHEEL_STATE.idle :{
+		show_number = false;
 		if (keyboard_check_pressed(vk_space) || mouse_check_button_pressed(mb_left)){
-			target_index = irandom(array_length(numbers) - 1);
-			spin_the_wheel(target_index);	
+			//target_index = irandom(array_length(numbers) - 1);
+			var _target_index = get_target_index()
+			spin_the_wheel(_target_index);	
+			initialise_countdown();
 		}
 	}; break;
+	case WHEEL_STATE.countdown :{
+		show_number = false;
+	}; break;
 	case WHEEL_STATE.spinning :{
+		show_number = true;
 	    rotation_wheel += rotation_speed;
     
 	    // Track total steps taken during the spinning phase
@@ -21,6 +28,7 @@ switch state{
 	}; break;
 
 	case WHEEL_STATE.finishing :{
+		show_number = true;
 		rotation_wheel += rotation_speed;
 		//show_debug_message("rotation_speed: " + string(rotation_speed));
 		if (rotation_speed < 0){
@@ -32,6 +40,7 @@ switch state{
 	}; break;
 	
 	case WHEEL_STATE.reverse :{
+		show_number = true;
 		if (objGauge.image_angle > 0){
 			var _angle = min(0.1, objGauge.image_angle);
 			objGauge.image_angle -= _angle;

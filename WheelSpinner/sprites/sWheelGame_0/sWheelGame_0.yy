@@ -19,6 +19,7 @@
   "height":844,
   "HTile":false,
   "layers":[
+    {"$GMImageLayer":"","%Name":"ab9930d8-940c-473a-b6a1-5b0a3c14d694","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"ab9930d8-940c-473a-b6a1-5b0a3c14d694","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
     {"$GMImageLayer":"","%Name":"62b03f96-8091-4dcd-aca9-5a2b145bde78","blendMode":0,"displayName":"default","isLocked":false,"name":"62b03f96-8091-4dcd-aca9-5a2b145bde78","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"sWheelGame_0",

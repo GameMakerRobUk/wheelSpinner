@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"initialise_countdown",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"initialise_countdown",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

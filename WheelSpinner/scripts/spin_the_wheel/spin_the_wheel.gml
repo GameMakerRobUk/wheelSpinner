@@ -21,7 +21,7 @@ function spin_the_wheel(_target_index = 0){ // Default target to 0 if none provi
     rotation_so_far = 0;
 	steps_taken_in_spin_phase = 0;
     rotation_speed = rotation_speed_base; // e.g. -10 degrees per step at full speed
-    state = WHEEL_STATE.spinning;
+    state = WHEEL_STATE.spinning;//WHEEL_STATE.countdown;
  
 
     // Calculate total steps needed: (Full Spins * Steps per 360 degrees) + extra steps

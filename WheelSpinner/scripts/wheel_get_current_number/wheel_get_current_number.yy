@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"wheel_get_current_number",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"wheel_get_current_number",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
