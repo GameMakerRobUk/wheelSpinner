@@ -1,13 +1,5 @@
-//draw_set_halign(fa_left);
-//draw_text(0,0,"rotation_wheel: " + string(normalise_angle(rotation_wheel)));
-//draw_text(0,40,"rotation_gauge: " + string(rotation_gauge));
-//draw_text(0,80,"rotation_speed: " + string(rotation_speed));
-
-//draw_set_halign(fa_center);
-//if (target_index != -1){
-//	draw_text(GUI_W/2, 20, string(target_index) + " | num: " + string(numbers[target_index]))
-//}
-
+#region DRAW the numbers on the RIGHT, no longer used/needed
+/*
 draw_set_font(fnt_numbers);
 var _nums_per_row = 5;
 var _w_per_num = 120;
@@ -38,3 +30,5 @@ for (var i = 0; i < array_length(numbers); i ++){
 		_y += 60;
 	}
 }
+*/
+#endregion

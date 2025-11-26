@@ -1,9 +1,9 @@
 {
   "$GMScript":"v1",
-  "%Name":"get_target_index",
+  "%Name":"jsonScripts",
   "isCompatibility":false,
   "isDnD":false,
-  "name":"get_target_index",
+  "name":"jsonScripts",
   "parent":{
     "name":"Scripts",
     "path":"folders/Scripts.yy",

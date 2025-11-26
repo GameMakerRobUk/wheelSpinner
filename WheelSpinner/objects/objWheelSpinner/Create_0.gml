@@ -21,9 +21,8 @@ total_rotation_steps_needed = 0;
 extra_steps_needed = 0;
 current_index = 0; // Initialize current index
 pin_count = 37;
-target_index = -1;
 
-enum WHEEL_STATE {idle, countdown, spinning, finishing, reverse}
+enum WHEEL_STATE {idle, countdown, spinning, finishing, reverse, win_screen}
 
 state = WHEEL_STATE.idle;
 
@@ -33,11 +32,9 @@ numbers = [
     4, 19, 15, 32
 ];
 
-//Create json file (for testing only)
-var _str = json_stringify({number : 4})
+//Create json file (for testing only) REMOVE WHEN NOT TESTING
+var _str = json_stringify({number : 12, is_exciting : false})
 
 var _file = file_text_open_write(working_directory + "json.txt");
 file_text_write_string(_file, _str);
 file_text_close(_file);
-
-show_debug_message("_file: " + string(_file))
