@@ -12,6 +12,8 @@ function spin_the_wheel(_target_index = 0){ // Default target to 0 if none provi
     // Calculate the exact total *extra steps* needed to cover this index difference.
     // Use the exact calculation from the previous answer: Steps per position = (GAME_SPEED * 3) / pin_count
     extra_steps_needed = (_index_diff * (GAME_SPEED * 3) / pin_count);
+	
+	show_debug_message("index_diff: " + string(_index_diff) + " | estimated angle: " + string(_index_diff * (360/pin_count)))
     
     // Set up the spin parameters
     spins_wanted = irandom_range(1, 2); // Use 3 full spins minimum for drama

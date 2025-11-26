@@ -21,7 +21,7 @@ current_index = 0; // Initialize current index
 pin_count = 37;
 target_index = -1;
 
-enum WHEEL_STATE {idle, spinning, finishing}
+enum WHEEL_STATE {idle, spinning, finishing, reverse}
 
 state = WHEEL_STATE.idle;
 

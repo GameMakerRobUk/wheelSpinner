@@ -27,7 +27,17 @@ switch state{
 			//show_debug_message("rotation_speed + 0.1: " + string(rotation_speed + 0.1))
 			rotation_speed = clamp(rotation_speed + 0.01, rotation_speed_base, 0);	
 		}else{
-			state = WHEEL_STATE.idle;	
+			state = WHEEL_STATE.reverse;	
+		}
+	}; break;
+	
+	case WHEEL_STATE.reverse :{
+		if (objGauge.image_angle > 0){
+			var _angle = min(0.1, objGauge.image_angle);
+			objGauge.image_angle -= _angle;
+			rotation_wheel += _angle;
+		}else{
+			state = WHEEL_STATE.idle;
 		}
 	}; break;
 }

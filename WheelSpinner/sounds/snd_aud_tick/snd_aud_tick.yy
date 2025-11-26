@@ -1,6 +1,6 @@
 {
   "$GMSound":"",
-  "%Name":"aud_tick",
+  "%Name":"snd_aud_tick",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,7 +10,7 @@
   "compression":0,
   "conversionMode":0,
   "duration":0.078843534,
-  "name":"aud_tick",
+  "name":"snd_aud_tick",
   "parent":{
     "name":"Sounds",
     "path":"folders/Sounds.yy",
@@ -19,7 +19,7 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"aud_tick.wav",
+  "soundFile":"snd_aud_tick.wav",
   "type":0,
   "volume":1.0,
 }
