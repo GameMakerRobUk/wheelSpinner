@@ -32,10 +32,21 @@ switch state{
 	}; break;
 }
 
-rotation_wheel += ((keyboard_check_pressed(vk_right) - keyboard_check_pressed(vk_left)) * rotation_speed_base);
+with objPin{
+	x = other.x + lengthdir_x(len, other.rotation_wheel + angle_start);	
+	y = other.y + lengthdir_y(len, other.rotation_wheel + angle_start);	
+}
+
+//rotation_wheel += ((keyboard_check_pressed(vk_right) - keyboard_check_pressed(vk_left)) * rotation_speed_base);
 
 //rotation = 0;
 
 
 //rotation_wheel += keyboard_check_pressed(vk_right) - keyboard_check_pressed(vk_left);
 //rotation_gauge += keyboard_check_pressed(vk_up) - keyboard_check_pressed(vk_down);
+
+//objGauge.image_angle = clamp(objGauge.image_angle - 5, 0, 45);
+
+//while (collision_point(objGauge.x, objGauge.y, objPin, true, false)!= noone){
+//	objGauge.image_angle += 1; 	
+//}
